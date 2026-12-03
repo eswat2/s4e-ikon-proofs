@@ -1,6 +1,6 @@
 {
   "name": "svelte-app",
-  "version": "0.0.1541",
+  "version": "0.0.1542",
   "type": "module",
   "engines": {
     "node": ">=18"
