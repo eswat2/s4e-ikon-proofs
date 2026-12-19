@@ -4,7 +4,7 @@
   let min = 24;
   let max = 480;
   let step = 4;
-  let value = 24;
+  let value = $state(24);
   let width = 200;
   let tag = 'px';
 </script>
